@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive Pricing Plans | Sundus Feroz</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="pricing-wrapper">
+    <header class="pricing-header">
+      <span class="eyebrow">FLEXIBLE PLANS</span>
+      <h1>Simple, Transparent Pricing</h1>
+      <p>Choose a plan that fits your workflow. Switch between monthly and annual billing anytime.</p>
+
+      <!-- Billing Toggle -->
+      <div class="billing-toggle" role="group" aria-label="Billing frequency">
+        <span class="billing-label active" id="monthly-label">Monthly</span>
+        <button type="button" class="switch" id="billing-switch" aria-pressed="false" aria-label="Toggle annual billing">
+          <span class="switch-thumb"></span>
+        </button>
+        <span class="billing-label" id="yearly-label">
+          Yearly <span class="discount-badge">Save 20%</span>
+        </span>
+      </div>
+    </header>
+
+    <!-- Pricing Cards Grid -->
+    <section class="cards-grid" aria-label="Pricing plans">
+      <!-- Starter Plan -->
+      <article class="card" data-plan="Starter">
+        <div class="card-top">
+          <h2>Starter</h2>
+          <p class="plan-desc">Best for personal projects and beginners.</p>
+          <div class="price-box">
+            <span class="currency">$</span>
+            <span class="price" data-monthly="9" data-yearly="7">9</span>
+            <span class="period">/ month</span>
+          </div>
+          <p class="billing-note">Billed monthly</p>
+        </div>
+
+        <ul class="features">
+          <li>3 Active Projects</li>
+          <li>Basic Analytics Dashboard</li>
+          <li>5 GB Cloud Storage</li>
+          <li>Community Email Support</li>
+        </ul>
+
+        <button type="button" class="select-btn">Choose Starter</button>
+      </article>
+
+      <!-- Pro Plan (Popular) -->
+      <article class="card popular selected" data-plan="Pro">
+        <span class="popular-tag">MOST POPULAR</span>
+        <div class="card-top">
+          <h2>Pro</h2>
+          <p class="plan-desc">Ideal for growing freelancers and creators.</p>
+          <div class="price-box">
+            <span class="currency">$</span>
+            <span class="price" data-monthly="24" data-yearly="19">24</span>
+            <span class="period">/ month</span>
+          </div>
+          <p class="billing-note">Billed monthly</p>
+        </div>
+
+        <ul class="features">
+          <li>Unlimited Active Projects</li>
+          <li>Advanced SEO & Performance Tools</li>
+          <li>50 GB Cloud Storage</li>
+          <li>Custom Domain & SSL Included</li>
+          <li>Priority 24/7 Support</li>
+        </ul>
+
+        <button type="button" class="select-btn">Selected: Pro</button>
+      </article>
+
+      <!-- Enterprise Plan -->
+      <article class="card" data-plan="Enterprise">
+        <div class="card-top">
+          <h2>Enterprise</h2>
+          <p class="plan-desc">Built for agencies and high-traffic teams.</p>
+          <div class="price-box">
+            <span class="currency">$</span>
+            <span class="price" data-monthly="59" data-yearly="47">59</span>
+            <span class="period">/ month</span>
+          </div>
+          <p class="billing-note">Billed monthly</p>
+        </div>
+
+        <ul class="features">
+          <li>Everything in Pro</li>
+          <li>Unlimited Team Collaborators</li>
+          <li>500 GB Dedicated Storage</li>
+          <li>Dedicated Account Manager</li>
+          <li>Custom API & SLA Guarantee</li>
+        </ul>
+
+        <button type="button" class="select-btn">Choose Enterprise</button>
+      </article>
+    </section>
+
+    <!-- Interactive Selection Feedback -->
+    <div class="selection-banner" id="selection-banner" aria-live="polite">
+      Currently selected: <strong>Pro Plan</strong> ($24/month — Monthly billing)
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
